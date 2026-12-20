@@ -1056,5 +1056,16 @@
             <sparkle:minimumSystemVersion>10.9.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/amaxwell/tlutility/releases/download/1.58/TeX.Live.Utility.app-1.58.zip" sparkle:version="1.58" length="41009919" type="application/octet-stream" sparkle:dsaSignature="MCwCFAWT4dsqmrc97KbLuUmBZVOhPA2yAhQfThlyd2vi7YmKiXOZxi8htG7EMQ=="></enclosure>
         </item>
+        <item>
+            <title>Version 1.61</title>
+            <description><![CDATA[
+    	    <h3>Changes Since 1.58</h3>
+    	        <li>The info panel now uses tlmgr show instead of reading the database directly; this was the fallback code path, but it's a bit slower. This should fix minor breakage of the info panel after yesterday's tlmgr release, since apparently some of you weird nerds actually use that feature.</li>
+    	        <li>Don't bother looking for 1.59 and 1.60. I wasted two perfectly good version numbers trying to get Apple's stupid notarization security theater to work. Apparently I need to log in and click through yet another a updated EULA in order for Apple to resume providing a for-pay service.</li>
+            ]]></description>
+            <pubDate>Sun, 20 Dec 2026 04:28:45 +0000</pubDate>
+            <sparkle:minimumSystemVersion>10.9.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/amaxwell/tlutility/releases/download/1.61/TeX.Live.Utility.app-1.61.zip" sparkle:version="1.61" length="41009642" type="application/octet-stream" sparkle:dsaSignature="MCwCFHL005OnP9n+W8GgFcwVlb7pR/o8AhQQIm0/7xoLmILdC0YDEOy+a76BGg=="></enclosure>
+        </item>
     </channel>
 </rss>
