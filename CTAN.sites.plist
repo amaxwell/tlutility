@@ -8,6 +8,18 @@
 		<array>
 			<dict>
 				<key>country</key>
+				<string>Kenya</string>
+				<key>name</key>
+				<string>mirror.xcobean.co.ke</string>
+				<key>urls</key>
+				<array>
+					<string>http://mirror.xcobean.co.ke/ctan/</string>
+					<string>rsync://mirror.xcobean.co.ke/ctan/</string>
+					<string>https://mirror.xcobean.co.ke/ctan/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
 				<string>Morocco</string>
 				<key>name</key>
 				<string>mirror.marwan.ma</string>
@@ -374,6 +386,18 @@
 				<key>country</key>
 				<string>Singapore</string>
 				<key>name</key>
+				<string>mirror.freedif.org</string>
+				<key>urls</key>
+				<array>
+					<string>http://mirror.freedif.org/CTAN/</string>
+					<string>rsync://mirror.freedif.org/CTAN/</string>
+					<string>https://mirror.freedif.org/CTAN/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
+				<string>Singapore</string>
+				<key>name</key>
 				<string>sg.mirrors.cicku.me</string>
 				<key>urls</key>
 				<array>
@@ -418,16 +442,6 @@
 		</array>
 		<key>Europe</key>
 		<array>
-			<dict>
-				<key>country</key>
-				<string>Austria</string>
-				<key>name</key>
-				<string>at.ctan.niranjan.co</string>
-				<key>urls</key>
-				<array>
-					<string>https://at.ctan.niranjan.co/</string>
-				</array>
-			</dict>
 			<dict>
 				<key>country</key>
 				<string>Austria</string>
@@ -513,6 +527,17 @@
 			</dict>
 			<dict>
 				<key>country</key>
+				<string>Czechia</string>
+				<key>name</key>
+				<string>tex.nic.cz</string>
+				<key>urls</key>
+				<array>
+					<string>rsync://tex.nic.cz/CTAN/</string>
+					<string>https://tex.nic.cz/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
 				<string>Denmark</string>
 				<key>name</key>
 				<string>mirrors.dotsrc.org</string>
@@ -559,6 +584,18 @@
 				<key>country</key>
 				<string>Finland</string>
 				<key>name</key>
+				<string>mirror.download.org</string>
+				<key>urls</key>
+				<array>
+					<string>http://mirror.download.org/ctan/</string>
+					<string>rsync://mirror.download.org/ctan/</string>
+					<string>https://mirror.download.org/ctan/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
+				<string>Finland</string>
+				<key>name</key>
 				<string>texlive.info</string>
 				<key>urls</key>
 				<array>
@@ -584,6 +621,16 @@
 				<key>urls</key>
 				<array>
 					<string>https://ctan.mines-albi.fr/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
+				<string>France</string>
+				<key>name</key>
+				<string>ctan.sw-servers.net</string>
+				<key>urls</key>
+				<array>
+					<string>https://ctan.sw-servers.net/</string>
 				</array>
 			</dict>
 			<dict>
@@ -1235,6 +1282,17 @@
 			</dict>
 			<dict>
 				<key>country</key>
+				<string>Turkey</string>
+				<key>name</key>
+				<string>mirror.ixirhost.com</string>
+				<key>urls</key>
+				<array>
+					<string>http://mirror.ixirhost.com/CTAN/</string>
+					<string>https://mirror.ixirhost.com/CTAN/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
 				<string>United Kingdom</string>
 				<key>name</key>
 				<string>gb.mirrors.cicku.me</string>
@@ -1361,6 +1419,17 @@
 				<array>
 					<string>ftp://mirrors.ucr.ac.cr/CTAN/</string>
 					<string>https://mirrors.ucr.ac.cr/CTAN/</string>
+				</array>
+			</dict>
+			<dict>
+				<key>country</key>
+				<string>USA</string>
+				<key>name</key>
+				<string>ctan.katoptra.org</string>
+				<key>urls</key>
+				<array>
+					<string>http://ctan.katoptra.org/</string>
+					<string>https://ctan.katoptra.org/</string>
 				</array>
 			</dict>
 			<dict>
@@ -1561,6 +1630,6 @@
 		</array>
 	</dict>
 	<key>timestamp</key>
-	<real>1790901498.403941</real>
+	<real>1797739542.783215</real>
 </dict>
 </plist>
