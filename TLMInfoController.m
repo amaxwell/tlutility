@@ -504,7 +504,12 @@ static NSArray * __TLMURLsFromTexdocOutput2(NSString *outputString)
             // clear previous title and file proxy icon
             [[self window] setTitle:[NSString stringWithFormat:NSLocalizedString(@"Searching%C", @"info panel title"), TLM_ELLIPSIS]];
             [[self window] setRepresentedURL:nil];
-            
+#if 0
+            /*
+             As of December 2026, the catalogue info has been broken out into a separate
+             tlpdb, and dump-tlpdb doesn't provide shortdesc/longdesc yet. Disable the
+             database reading for now, and just use tlmgr show in spite of the perf hit.
+             */
             NSMutableSet *packages = [NSMutableSet set];
             // !!! what to do if the db hasn't been loaded yet for this mirror?
             [packages addObjectsFromArray:[[TLMDatabase databaseForMirrorURL:mirrorURL] packages]];
@@ -520,7 +525,7 @@ static NSArray * __TLMURLsFromTexdocOutput2(NSString *outputString)
             }
         
             TLMLog(__func__, @"%@ not found in database; reverting to `tlmgr show`.", [package infoName]);
-
+#endif
             [self setFileObjects:nil];
             [_fileView reloadIcons];
             
